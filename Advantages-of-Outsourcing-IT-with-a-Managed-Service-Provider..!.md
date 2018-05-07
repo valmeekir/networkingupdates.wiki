@@ -26,4 +26,4 @@ Since adaptable arrangements can oblige quick changes, they likewise enable firm
 
 Considering outsourcing IT services? Adjust Managed Services has gotten numerous industry honors and acknowledgment for greatness in innovation development, security and customer service.
 
-For more information visit here [[IT Managed Service Provider](https://www.extnoc.com/)]
+For more information visit here [IT Managed Service Provider](https://www.extnoc.com/)
