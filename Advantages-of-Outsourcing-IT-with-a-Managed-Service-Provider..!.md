@@ -1,4 +1,4 @@
-Innovation changes at an extremely quick pace. Specialized wonders have expanded efficiency and coordinated effort yet staying aware of the advancing scene can be both testing and tedious. Also, as a business develops, its IT necessities will unavoidably change. Permitting a managed services supplier (MSP) to bear a portion of the obligation can help lessen and control costs, increment proficiency, and intensity, and give versatility. 
+Innovation changes at an extremely quick pace. Specialized wonders have expanded efficiency and coordinated effort yet staying aware of the advancing scene can be both testing and tedious. Also, as a business develops, its IT necessities will unavoidably change. Permitting a [managed service provider](https://en.wikipedia.org/wiki/Managed_services#Managed_services_provider) (MSP) to bear a portion of the obligation can help lessen and control costs, increment proficiency, and intensity, and give versatility. 
 
 1. Cost Funds 
 
